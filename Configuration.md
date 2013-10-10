@@ -14,7 +14,7 @@ First, you're going to need a ShowRSS account. Don't have it? No problem, go to 
 * Open Catch, and it will present you the Preferences window (or click the icon and select "Preferences...")
 * Paste the URL you copied earlier in the text box where it says Feed URL
 * Click OK
-* You only have to go through this procedure once. Now Catch will begin to automatically download new torrent files. Pat yourself in the back :)
+You only have to go through this procedure once. Now Catch will begin to automatically download new torrent files. Pat yourself in the back :)
 
 # Configuring your BitTorrent client
 ## Transmission
