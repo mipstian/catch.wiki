@@ -8,7 +8,7 @@ To run Catch you need a computer with Mac OS X 10.7 (Lion) or better.
 Tu use it, you'll also need an Internet connection and a ShowRSS account. Read the next section to get started.
 
 # Setting up Catch
-First, you're going to need a ShowRSS account. Don't have it? No problem, go to http://showrss.karmorra.info/ and get one, it's quick, easy, and free. Use your account to select the shows you want to watch. When you're done, follow this steps:
+First, you're going to need a ShowRSS account. Don't have it? No problem, go to http://showrss.info/ and get one, it's quick, easy, and free. Use your account to select the shows you want to watch. When you're done, follow this steps:
 
 * Log in to your ShowRSS account and select "feeds", then select Generate. A page will open with two URLs (web addresses) that start with "http://showrss.info/rss.php?". Copy the one named "Namespaces and no magnets"
 * Open Catch, and it will present you the Preferences window (or click the icon and select "Preferences...")
