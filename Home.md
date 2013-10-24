@@ -1,4 +1,4 @@
-[Catch](http://www.giorgiocalderolla.com/index.html#catch) is a Mac OS X application that runs in the menubar, and will automatically download any new torrent files in your [ShowRSS](http://showrss.info/) feed to a folder you can choose, and optionally open them in your favorite BitTorrent client. You will never miss an episode again :)
+[Catch](http://www.giorgiocalderolla.com/index.html#catch) is an OS X application that runs in the menubar, and will automatically download any new torrent files in your [ShowRSS](http://showrss.info/) feed to a folder you can choose, and optionally open them in your favorite BitTorrent client. You will never miss an episode again :)
 
 It's free. And open-source.
 
@@ -14,6 +14,6 @@ Features:
 * Automatic updates
 * Speaks English (US and UK), Deutsch, Français, Español, Nederlands, Català, Finnish (suomi), 中文 (简体), 中文 (繁體) and Italiano
 
-Catch runs on Mac OS X 10.7 Lion (or better)
+Catch runs on OS X 10.7 Lion (or better)
 
 [Help me configure Catch](Configuration)
