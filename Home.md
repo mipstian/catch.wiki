@@ -16,4 +16,4 @@ Features:
 
 Catch runs on OS X 10.7 Lion (or better)
 
-[Help me configure Catch](./wiki/Configuration)
+[Help me configure Catch](./Configuration)
