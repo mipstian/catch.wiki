@@ -12,4 +12,5 @@
 * chantal (Dutch) https://code.google.com/u/105981687824019858167/
 * mutsuda (Spanish, Catalan) https://code.google.com/u/104350504146787556656/
 * johanna.knuuttila (Finnish) https://code.google.com/u/101461560384485752687/
+* bytepl (Polish) https://github.com/bytepl
 * Giorgio Calderolla (English, Italian) http://giorgiocalderolla.com/
