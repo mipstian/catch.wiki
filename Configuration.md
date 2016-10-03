@@ -21,6 +21,7 @@ You only have to go through this procedure once. Now Catch will begin to automat
 * Select Transfers, then the Adding tab
 * Check "Start transfers when added"
 * Uncheck "Display a window when opening a torrent file". Or, leave it checked and also check "Only when adding manually" if you normally want to see the window.
+* Make sure you have a default download directory set (do not use "Same as torrent file"), otherwise Transmission will always prompt for a download location when a magnet link is opened.
 
 Transmission will now automatically download all your TV Shows as soon as Catch gets them!
 
