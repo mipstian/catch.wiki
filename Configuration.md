@@ -8,10 +8,10 @@ To run Catch you need a Mac running OS X 10.8 (Mountain Lion) or better, and a S
 # Setting up Catch
 First, you're going to need a ShowRSS account. Don't have it? No problem, go to http://showrss.info/ and get one, it's quick, easy, and free. Use your account to select the shows you want to watch. When you're done, follow this steps:
 
-* Log in to your ShowRSS account and go to the [Feeds Page](http://showrss.info/?cs=feeds), then select Generate. A page will open with some URLs (web addresses) that start with "http://showrss.info/rss.php". Check "Enable namespaces", and copy the resulting link. Magnet links are incompatible with the "Organize in folders by show name" feature, so check "Disable magnets" if you use it.
-* Open Catch, and it will present you the Preferences window (or click the icon and select "Preferences...")
-* Paste the URL you copied earlier in the text box where it says Feed URL
-* Click OK
+* Log in to your ShowRSS account and go to the [Feeds Page](http://showrss.info/?cs=feeds), then select Generate. A page will open with some URLs (web addresses) that start with "http://showrss.info/rss.php". Check "Enable namespaces", and copy the resulting link. Magnet links are highly recommended.
+* Open Catch, and it will present you the Preferences window (or click the icon and select "Preferences...").
+* Paste the URL you copied earlier in the text box where it says Feed URL.
+* Click OK.
 
 You only have to go through this procedure once. Now Catch will begin to automatically download new torrent files. Pat yourself in the back :)
 
