@@ -3,13 +3,13 @@ This document will assist you in configuring Catch and your BitTorrent client, s
 You do not need to do everything described here, just look for help if you don't know how to do something.
 
 # System Requirements
-Any Mac running macOS 10.8 "Mountain Lion" or newer will do just fine.
+Any Mac running macOS 10.10 "Yosemite" or newer will do just fine.
 
-# Getting a ShowRSS Account
-[Visit ShowRSS](http://showrss.info/) and sign up: it's quick, easy, and free. Use your account to select the shows you want Catch to download automatically.
+# Getting a ShowRSS Feed
+* [Visit ShowRSS](http://showrss.info/) and sign up: it's quick, easy, and free. Use your account to select the shows you want Catch to download automatically.
+* Log in to your ShowRSS account and go to [My Feed](http://showrss.info/feeds). Leave the settings as they are and copy the link found next to *"Your custom feed address:"* at the bottom of the page.
 
 # Setting up Catch
-* Log in to your ShowRSS account and go to [My Feed](http://showrss.info/feeds). Leave the settings as they are and copy the link found next to *"Your custom feed address:"* at the bottom of the page.
 * Open Catch, and it will present you the Preferences window (or click the menubar icon and select *"Preferences..."*).
 * Paste the link you copied earlier in the text box labeled *"Feed URL"*, and click OK.
 
