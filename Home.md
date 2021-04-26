@@ -1,4 +1,4 @@
-[Catch](http://www.giorgiocalderolla.com/index.html#catch) is an OS X application that runs in the menubar, and will automatically download any new torrent files in your [ShowRSS](http://showrss.info/) feed to a folder you can choose, and optionally open them in your favorite BitTorrent client. You will never miss an episode again :)
+[Catch](http://www.giorgiocalderolla.com/index.html#catch) is the easiest way to do broadcatching on the Mac. Just add your feeds and new episodes will be downloaded as they are released.
 
 [[Help me configure Catch|Configuration]]
 
